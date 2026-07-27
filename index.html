@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shravya — Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #212121; }
+  h1 { color: #6200ea; }
+  h2 { color: #212121; margin-top: 2em; }
+  code { background: #f5f5f5; padding: 2px 6px; border-radius: 4px; }
+  .updated { color: #757575; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Shravya — Privacy Policy</h1>
+<p class="updated">Last updated: 27 July 2026</p>
+
+<p>Shravya ("the app") reads PDF and ebook documents aloud in Telugu, Hindi, and English, and lets you ask spoken questions about a document's content. This page explains what data the app handles and why.</p>
+
+<h2>What the app collects and sends</h2>
+<p>Shravya does not currently require an account and does not collect your name, email, or any persistent profile. When you use specific features, the following happens:</p>
+<ul>
+  <li><strong>Documents you upload:</strong> the text content of the PDF/ebook you choose is sent to Shravya's backend server to be read aloud and to answer your questions about it. This text is also sent to third-party AI providers (OpenAI, for generating searchable embeddings) so the app can find the relevant part of your document when you ask a question.</li>
+  <li><strong>Voice recordings:</strong> when you use "Ask a Question," your microphone recording is sent to Groq (a speech-to-text API provider) to be transcribed into text. The audio is not stored by Shravya after transcription.</li>
+  <li><strong>Questions and answers:</strong> your transcribed question, along with relevant snippets of your document, is sent to an AI language model (Groq or OpenAI) to generate an answer.</li>
+  <li><strong>Text-to-speech audio:</strong> text from your document or from an answer is sent to ElevenLabs (for Telugu/Hindi) or Google's text-to-speech service (for English, and as a fallback) to generate the audio you hear.</li>
+</ul>
+
+<h2>What the app does <em>not</em> do</h2>
+<ul>
+  <li>No advertising or analytics tracking SDKs</li>
+  <li>No selling or sharing of your data with data brokers</li>
+  <li>No persistent user account or login (as of this version)</li>
+</ul>
+
+<h2>Permissions the app requests</h2>
+<ul>
+  <li><strong>Microphone:</strong> only used when you actively tap the microphone button to ask a question.</li>
+  <li><strong>File/storage access:</strong> only used to let you pick a PDF file to upload.</li>
+</ul>
+
+<h2>Third-party processors</h2>
+<p>Shravya sends data to the following third parties solely to provide the app's core reading and Q&A functionality: OpenAI, Groq, ElevenLabs, and Google (Translate TTS). Each of these providers processes data under their own privacy policies and terms.</p>
+
+<h2>Data retention</h2>
+<p>Uploaded document content is stored on Shravya's backend server to allow you to ask follow-up questions during your session. It is not linked to your identity beyond the session.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to <a href="mailto:gaya3.chinna@gmail.com">gaya3.chinna@gmail.com</a>.</p>
+</body>
+</html>
